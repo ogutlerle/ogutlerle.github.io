@@ -1,0 +1,128 @@
+/* ==========================================================================
+   Öğütlerle Yol Arkadaşım — Tema ve Erişilebilirlik Değişkenleri
+   Osmanlı yazma eseri / kütüphanesi: âhârlı kâğıt, lacivert, altın yaldız,
+   gül kurusu; gece modu, yazı büyütme ve azaltılmış hareket desteği.
+   ========================================================================== */
+
+:root {
+  /* Gündüz (Âhârlı Kâğıt) Paleti */
+  --kagit: #f5efe1;
+  --kagit-koyu: #ebe1cb;
+  --kagit-kart: #fcf9f2;
+  --kagit-ust: #fffdf8;
+
+  --lacivert: #162447;
+  --lacivert-koyu: #0f1a33;
+  --lacivert-acik: #243866;
+
+  --altin: #8f6912;          /* Metin kontrastı için koyu yaldız (AA uyumlu) */
+  --altin-parlak: #c99d33;   /* Süsleme, ikon ve vurgu çizgileri */
+  --altin-soluk: rgba(168, 126, 28, 0.15);
+  --altin-cerceve: rgba(168, 126, 28, 0.45);
+
+  --gul: #8c3d4f;            /* Gül kurusu — yüksek kontrastlı */
+  --gul-acik: rgba(140, 61, 79, 0.11);
+  --gul-sinir: rgba(140, 61, 79, 0.35);
+
+  --yesil-ebru: #28564e;     /* Doğrulama/başarı için dengeli çini yeşili */
+  --yesil-acik: rgba(40, 86, 78, 0.12);
+
+  --metin: #1e1b18;
+  --metin-ikincil: #4a4238;
+  --metin-soluk: #5d5347;
+  --metin-ters: #faf5e8;
+
+  --sinir: #d6c8ad;
+  --sinir-guclu: #b59f79;
+  --golge: 0 4px 18px rgba(22, 36, 71, 0.08);
+  --golge-kart: 0 2px 10px rgba(22, 36, 71, 0.06);
+  --golge-yukseltilmis: 0 10px 30px rgba(15, 26, 51, 0.14);
+
+  /* Tipografi */
+  --font-beyit: 'EB Garamond', 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-baslik: 'Cormorant Garamond', 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --font-arayuz: 'Source Sans 3', 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+
+  /* Ölçek (Yazı büyütme düğmesiyle değişir) */
+  --yazi-olcek: 1;
+  --taban-boyut: calc(16px * var(--yazi-olcek));
+  --beyit-boyut: calc(1.2rem * var(--yazi-olcek));
+
+  /* Köşeler & boşluklar */
+  --yaricap: 12px;
+  --yaricap-kucuk: 8px;
+  --ust-bar-yukseklik: 60px;
+  --alt-menu-yukseklik: 68px;
+  --icerik-max: 1120px;
+
+  /* Geçiş */
+  --gecis: 0.22s ease;
+}
+
+/* Yazı Boyutu Kademeleri */
+html[data-font-scale="sm"] {
+  --yazi-olcek: 0.94;
+}
+html[data-font-scale="md"] {
+  --yazi-olcek: 1;
+}
+html[data-font-scale="lg"] {
+  --yazi-olcek: 1.12;
+}
+html[data-font-scale="xl"] {
+  --yazi-olcek: 1.24;
+}
+
+/* Gece Modu (Lacivert Yazma Cilt) */
+html[data-theme="dark"] {
+  --kagit: #101728;
+  --kagit-koyu: #0b101d;
+  --kagit-kart: #162038;
+  --kagit-ust: #1c2947;
+
+  --lacivert: #ece1c6;
+  --lacivert-koyu: #f6efe0;
+  --lacivert-acik: #cbb994;
+
+  --altin: #e4be61;
+  --altin-parlak: #d4aa45;
+  --altin-soluk: rgba(224, 184, 87, 0.14);
+  --altin-cerceve: rgba(224, 184, 87, 0.42);
+
+  --gul: #e395a8;
+  --gul-acik: rgba(227, 149, 168, 0.14);
+  --gul-sinir: rgba(227, 149, 168, 0.38);
+
+  --yesil-ebru: #7ec4b5;
+  --yesil-acik: rgba(126, 196, 181, 0.15);
+
+  --metin: #f2ece0;
+  --metin-ikincil: #cec6b7;
+  --metin-soluk: #b2a898;
+  --metin-ters: #101728;
+
+  --sinir: #2b3859;
+  --sinir-guclu: #43537d;
+  --golge: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --golge-kart: 0 2px 12px rgba(0, 0, 0, 0.32);
+  --golge-yukseltilmis: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+
+/* Azaltılmış Hareket: sistem tercihi veya kullanıcı anahtarı */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html[data-motion="reduced"] *,
+html[data-motion="reduced"] *::before,
+html[data-motion="reduced"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
