@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="light" data-font-scale="md" data-motion="normal">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Divan Edebiyatı – Nâbî – Hayriyye konusunu etkileşimli biçimde keşfetmek için hazırlanmış dijital kütüphane ve kural tabanlı rehber.">
+  <meta name="theme-color" content="#162447">
+  <title>Öğütlerle Yol Arkadaşım — Nâbî · Hayriyye Dijital Rehberi</title>
+
+  <!-- Çevrimiçi ise klasik serif ve okunaklı arayüz yazı tipleri yüklenir;
+       internet yoksa veya file:// çevrimdışı açılışta sistem yazı tipine düşer. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tema.css">
+  <link rel="stylesheet" href="css/stil.css">
+  <link rel="stylesheet" href="css/oyunlar.css">
+</head>
+
+<body>
+  <a href="#anaIcerik" class="skip-link">Ana içeriğe geç</a>
+
+  <!-- ============================= ÜST ÇUBUK ============================= -->
+  <header class="ust-cubuk">
+    <div class="ust-ic">
+      <button type="button" class="marka-btn" data-git="giris" aria-label="Ana sayfaya dön">
+        <!-- Özgün SVG şemse / açık kitap amblemi -->
+        <svg class="marka-simge" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path
+            d="M20 2 L24.5 7.5 L32 8 L32.5 15.5 L38 20 L32.5 24.5 L32 32 L24.5 32.5 L20 38 L15.5 32.5 L8 32 L7.5 24.5 L2 20 L7.5 15.5 L8 8 L15.5 7.5 Z"
+            fill="#162447" stroke="#c99d33" stroke-width="1.6" />
+          <path d="M11 16 C14.5 14 18 15 20 17 C22 15 25.5 14 29 16 V26 C25.5 24.5 22 25 20 27 C18 25 14.5 24.5 11 26 Z"
+            fill="#faf5e8" stroke="#c99d33" stroke-width="1.2" />
+          <line x1="20" y1="17" x2="20" y2="27" stroke="#a87e1c" stroke-width="1.1" />
+        </svg>
+        <span class="marka-yazi">
+          <span class="marka-baslik">Öğütlerle Yol Arkadaşım</span>
+          <span class="marka-alt">Nâbî · Hayriyye</span>
+        </span>
+      </button>
+
+      <div class="ust-araclar" role="toolbar" aria-label="Görünüm ve erişilebilirlik ayarları">
+        <button type="button" class="arac-btn" id="yaziBoyutBtn" aria-label="Yazı boyutunu değiştir"
+          title="Yazı boyutunu değiştir">
+          <span aria-hidden="true">A+</span>
+        </button>
+        <button type="button" class="arac-btn" id="hareketBtn" aria-pressed="false" aria-label="Hareketi azalt"
+          title="Hareketi azalt">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4" />
+          </svg>
+        </button>
+        <button type="button" class="arac-btn" id="temaBtn" aria-pressed="false" aria-label="Gece moduna geç"
+          title="Gece moduna geç">
+          <svg id="temaIkon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Masaüstü Üst Menü -->
+    <nav class="masaustu-nav" aria-label="Ana menü">
+      <button type="button" class="masaustu-nav-btn aktif" data-git="giris">Giriş</button>
+      <button type="button" class="masaustu-nav-btn" data-git="kutuphane">Kütüphane</button>
+      <button type="button" class="masaustu-nav-btn" data-git="secki25">25 Seçkin Beyit</button>
+      <button type="button" class="masaustu-nav-btn" data-git="nabi">Nâbî'nin Dünyası</button>
+      <button type="button" class="masaustu-nav-btn" data-git="gunun-ogudu">Günün Öğüdü</button>
+      <button type="button" class="masaustu-nav-btn" data-git="lugatce">Lügatçe</button>
+      <button type="button" class="masaustu-nav-btn" data-git="degerler">Değer Haritası</button>
+      <button type="button" class="masaustu-nav-btn" data-git="sohbet">Yol Arkadaşı</button>
+      <button type="button" class="masaustu-nav-btn" data-git="ikilem">Karar Kavşağı</button>
+      <button type="button" class="masaustu-nav-btn" data-git="oyunlar">Oyunlar</button>
+      <button type="button" class="masaustu-nav-btn" data-git="hakkinda">Hakkında</button>
+    </nav>
+  </header>
+
+  <!-- ============================= ANA İÇERİK ============================= -->
+  <main id="anaIcerik" class="ana-icerik">
+
+    <!-- 1. GİRİŞ KAPISI -->
+    <section id="bolum-giris" class="bolum aktif" aria-label="Giriş Kapısı">
+      <div class="kapi-alani">
+        <div class="kitap-sahne" id="kitapSahne">
+          <!-- Açılır Sol ve Sağ Kapak -->
+          <div class="kitap-kanat sol" aria-hidden="true">
+            <svg width="96" height="96" viewBox="0 0 100 100" fill="none">
+              <circle cx="50" cy="50" r="36" stroke="#d4aa45" stroke-width="1.5" stroke-dasharray="4 4" />
+              <path d="M50 16 L58 42 L84 50 L58 58 L50 84 L42 58 L16 50 L42 42 Z" stroke="#e5be5e" stroke-width="1.5"
+                fill="rgba(212,170,69,0.12)" />
+            </svg>
+          </div>
+          <div class="kitap-kanat sag" aria-hidden="true">
+            <svg width="96" height="96" viewBox="0 0 100 100" fill="none">
+              <circle cx="50" cy="50" r="36" stroke="#d4aa45" stroke-width="1.5" stroke-dasharray="4 4" />
+              <path d="M50 16 L58 42 L84 50 L58 58 L50 84 L42 58 L16 50 L42 42 Z" stroke="#e5be5e" stroke-width="1.5"
+                fill="rgba(212,170,69,0.12)" />
+            </svg>
+          </div>
+          <button type="button" class="kitap-muhur" id="kitapMuhur" aria-label="Kapıyı aç">
+            <span>Kapıyı</span>
+            <small>Aç</small>
+          </button>
+
+          <!-- Kitap İçi Karşılama -->
+          <div class="kitap-ic-sayfa">
+            <div class="yolcu-rozeti" id="yolcuRozeti" hidden>
+              <span class="yolcu-avatar-kucuk" id="yolcuAvatarKucuk" aria-hidden="true"></span>
+              <span class="yolcu-selam" id="yolcuSelam"></span>
+            </div>
+
+            <!-- Sade Osmanlı Minyatürü (Özgün SVG — telifsiz) -->
+            <div class="minyatur-sahne" aria-hidden="true">
+              <svg class="minyatur-svg" viewBox="0 0 360 155" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="minGok" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#132245"/>
+                    <stop offset="65%" stop-color="#223663"/>
+                    <stop offset="100%" stop-color="#4e3044"/>
+                  </linearGradient>
+                  <linearGradient id="minAltin" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#f2d68a"/>
+                    <stop offset="100%" stop-color="#b88820"/>
+                  </linearGradient>
+                  <clipPath id="minKemerClip">
+                    <path d="M18 145 V62 Q18 16 180 12 Q342 16 342 62 V145 Z"/>
+                  </clipPath>
+                </defs>
+                <!-- Dış altın cetvel -->
+                <rect x="4" y="4" width="352" height="147" rx="10" fill="#101c38" stroke="url(#minAltin)" stroke-width="1.6"/>
+                <rect x="9" y="9" width="342" height="137" rx="7" fill="none" stroke="rgba(232,196,106,0.42)" stroke-width="0.9"/>
+
+                <!-- Kemer içi manzara -->
+                <g clip-path="url(#minKemerClip)">
+                  <rect x="18" y="10" width="324" height="136" fill="url(#minGok)"/>
+                  <!-- Hilal ve yıldızlar -->
+                  <path d="M286 30 a11 11 0 1 0 9 18 a8.5 8.5 0 1 1 -9 -18 Z" fill="#f2d68a"/>
+                  <circle cx="88" cy="36" r="1.4" fill="#f6e3aa"/>
+                  <circle cx="122" cy="26" r="1.1" fill="#f6e3aa"/>
+                  <circle cx="242" cy="32" r="1.3" fill="#f6e3aa"/>
+                  <circle cx="308" cy="52" r="1.1" fill="#f6e3aa"/>
+                  <!-- Uzak kubbe ve ince minare silueti -->
+                  <path d="M40 112 Q78 86 116 112 Z" fill="#18284e"/>
+                  <rect x="122" y="72" width="5" height="40" fill="#18284e"/>
+                  <polygon points="124.5,60 121,72 128,72" fill="#c99d33"/>
+                  <path d="M238 112 Q276 82 314 112 Z" fill="#18284e"/>
+                  <!-- Servi ağaçları (Osmanlı minyatür motifi) -->
+                  <path d="M62 122 C54 104 56 80 62 66 C68 80 70 104 62 122 Z" fill="#234740" stroke="#c99d33" stroke-width="0.6"/>
+                  <path d="M298 122 C290 104 292 80 298 66 C304 80 306 104 298 122 Z" fill="#234740" stroke="#c99d33" stroke-width="0.6"/>
+                  <!-- Çini zemin -->
+                  <rect x="18" y="112" width="324" height="34" fill="#2d1f2e"/>
+                  <line x1="18" y1="112" x2="342" y2="112" stroke="#d4aa45" stroke-width="1"/>
+                  <!-- Halı / seccade deseni -->
+                  <rect x="108" y="118" width="144" height="22" rx="3" fill="#7c3345" stroke="#e5be5e" stroke-width="1"/>
+                  <path d="M180 121 L188 129 L180 137 L172 129 Z" fill="none" stroke="#f2d68a" stroke-width="1"/>
+                  <!-- Rahle ve açık yazma kitap -->
+                  <path d="M156 136 L176 112 L184 112 L204 136" stroke="#c99d33" stroke-width="2.4" stroke-linecap="round"/>
+                  <path d="M150 106 Q165 98 180 106 Q195 98 210 106 L207 118 Q194 112 180 118 Q166 112 153 118 Z" fill="#faf3e0" stroke="#c99d33" stroke-width="1.3"/>
+                  <line x1="180" y1="106" x2="180" y2="118" stroke="#a87e1c" stroke-width="1.1"/>
+                  <line x1="158" y1="109" x2="174" y2="109" stroke="#8c3d4f" stroke-width="0.9"/>
+                  <line x1="186" y1="109" x2="202" y2="109" stroke="#8c3d4f" stroke-width="0.9"/>
+                  <!-- Hokka ve kamış kalem -->
+                  <rect x="222" y="116" width="12" height="11" rx="2.5" fill="#162447" stroke="#e5be5e" stroke-width="1.1"/>
+                  <line x1="227" y1="116" x2="239" y2="96" stroke="#f2d68a" stroke-width="1.7" stroke-linecap="round"/>
+                  <!-- Lale motifi sol -->
+                  <path d="M130 126 C125 119 126 112 130 107 C134 112 135 119 130 126 Z" fill="#c95b73" stroke="#f2d68a" stroke-width="0.8"/>
+                </g>
+
+                <!-- Kemer altın çerçevesi ve tepe şemsesi -->
+                <path d="M18 145 V62 Q18 16 180 12 Q342 16 342 62 V145" fill="none" stroke="url(#minAltin)" stroke-width="1.8"/>
+                <path d="M180 4 L184 12 L180 18 L176 12 Z" fill="#f2d68a"/>
+              </svg>
+            </div>
+
+            <p class="kapi-ust-soz">Divan Edebiyatı · Hikemî Şiir · Nasihatnâme</p>
+            <h1 class="kapi-baslik">Öğütlerle Yol Arkadaşım</h1>
+            <div class="tezhip-ayrac" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6L12 2z" />
+              </svg>
+            </div>
+            <p class="kapi-aciklama" id="kapiAciklama">
+              Hoş geldiniz. Bu dijital kütüphanede 17. yüzyıl şairi Nâbî'nin <em>Hayriyye</em> adlı öğüt kitabından
+              seçilmiş 365 beyti özgün metinleri ve günümüz Türkçesiyle inceleyebilir, arama yapabilir ve rehberle
+              sohbet ederek keşfedebilirsiniz.
+            </p>
+            <div class="kapi-aksiyonlar">
+              <button type="button" class="btn btn-altin" data-git="kutuphane">Kütüphaneyi Aç</button>
+              <button type="button" class="btn btn-kapi-ikincil" data-git="nabi">Nâbî'nin Dünyası</button>
+              <button type="button" class="btn btn-kapi-ikincil btn-kucuk" id="profilDuzenleBtn">Avatar & İsim</button>
+              <button type="button" class="btn btn-kapi-ikincil btn-kucuk" id="kapiTekrarBtn">Kapıyı Kapat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Özet İstatistikler -->
+      <div class="istatistik-serit" aria-label="Kütüphane özeti">
+        <div class="istatistik-kutu">
+          <span class="istatistik-sayi" id="statBeyit">365</span>
+          <span class="istatistik-etiket">Özgün Beyit</span>
+        </div>
+        <div class="istatistik-kutu">
+          <span class="istatistik-sayi" id="statBahis">13</span>
+          <span class="istatistik-etiket">Bahis / Cilt</span>
+        </div>
+        <div class="istatistik-kutu">
+          <span class="istatistik-sayi" id="statFavori">0</span>
+          <span class="istatistik-etiket">Favoriniz</span>
+        </div>
+      </div>
+
+      <!-- Günün Öğüdü Önizleme -->
+      <section aria-labelledby="anaGununBaslik">
+        <div
+          style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+          <h2 id="anaGununBaslik" class="alt-bolum-baslik" style="margin:0;">Günün Öğüdü</h2>
+          <button type="button" class="btn btn-cerceveli btn-kucuk" data-git="gunun-ogudu">Tüm Görünüm</button>
+        </div>
+        <div id="anaGununOgudu"></div>
+      </section>
+
+      <!-- Hızlı Erişim Kartları -->
+      <section aria-labelledby="hizliErisimBaslik" style="margin-top:22px;">
+        <h2 id="hizliErisimBaslik" class="alt-bolum-baslik">Kütüphanede Neler Var?</h2>
+        <div class="hizli-grid">
+          <button type="button" class="hizli-kart" data-git="kutuphane">
+            <svg class="hizli-kart-ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+              <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+            </svg>
+            <h3>Dijital Kütüphane</h3>
+            <p>13 cilt hâlinde 365 beyit, Türkçe karşılık ve arama.</p>
+          </button>
+          <button type="button" class="hizli-kart lacivert" data-git="nabi">
+            <svg class="hizli-kart-ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 7v5l3 2" />
+            </svg>
+            <h3>Nâbî'nin Dünyası</h3>
+            <p>Hayatı, 17. yüzyıl, hikemî şiir ve zaman çizelgesi.</p>
+          </button>
+          <button type="button" class="hizli-kart yesil" data-git="sohbet">
+            <svg class="hizli-kart-ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
+            <h3>Yol Arkadaşı</h3>
+            <p>Kural tabanlı öğüt ve beyit rehberi.</p>
+          </button>
+          <button type="button" class="hizli-kart gul" data-git="oyunlar">
+            <svg class="hizli-kart-ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <path d="M6 12h4m-2-2v4m7-1h.01M18 11h.01" />
+              <rect x="2" y="6" width="20" height="12" rx="4" />
+            </svg>
+            <h3>Oyunlar & İkilem</h3>
+            <p>Karar Kavşağı, eşleştirme ve bilgi yarışması.</p>
+          </button>
+          <button type="button" class="hizli-kart" data-git="secki25">
+            <svg class="hizli-kart-ikon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              aria-hidden="true">
+              <polygon points="12 2 15 9 22 9 16.5 14 18.5 21 12 17 5.5 21 7.5 14 2 9 9 9 12 2" />
+            </svg>
+            <h3>25 Seçkin Beyit</h3>
+            <p>Özel seçki, açıklamalar ve 3 ayrı oyun.</p>
+          </button>
+        </div>
+      </section>
+    </section>
+
+    <!-- 2. NÂBÎ'NİN DÜNYASI -->
+    <section id="bolum-nabi" class="bolum" aria-label="Nâbî'nin Dünyası">
+      <div class="bolum-baslik-kutusu">
+        <span class="bolum-etiket">Arka Plan & Tarihçe</span>
+        <h2 class="bolum-baslik">Nâbî'nin Dünyası</h2>
+        <p class="bolum-alt">Nâbî'nin hayatını, 17. yüzyılı, hikemî şiir anlayışını, nasihatnâme geleneğini ve mesnevi
+          biçimini kısa kartlarla tanıyın.</p>
+      </div>
+
+      <div class="rehber-notu" role="note">
+        <span class="rehber-notu-etiket">Rehber notu</span>
+        Bu bölüm İskender Pala'nın <em>Yusuf Nâbî – Hayriyye</em> (Kapı Yayınları, İstanbul, 2004, s. 1–9) eseri esas
+        alınarak hazırlanmıştır; hikemî tarz açıklamasında Prof. Dr. Mine Mengi'nin çalışmasından yararlanılmıştır.
+      </div>
+
+      <div class="bilgi-grid" id="nabiKartlar"></div>
+
+      <h3 class="alt-bolum-baslik">Zaman Çizelgesi</h3>
+      <div class="zaman-cizelgesi" id="nabiZaman"></div>
+    </section>
+
+    <!-- 3. DİJİTAL KÜTÜPHANE -->
+    <section id="bolum-kutuphane" class="bolum" aria-label="Dijital Kütüphane">
+      <div class="bolum-baslik-kutusu">
+        <span class="bolum-etiket">Özgün Metin Kaynağı</span>
+        <h2 class="bolum-baslik">Dijital Kütüphane</h2>
+        <p class="bolum-alt">Her bahis bir cilt/raf olarak düzenlenmiştir. İstediğiniz cildi seçin veya kelime / beyit
+          numarasıyla tüm 365 beyit içinde arama yapın.</p>
+      </div>
+
+      <div class="arama-paneli">
+        <div class="arama-satir">
+          <div class="arama-kutu-sarma">
+            <label for="kutuphaneArama" class="sr-only">Beyitlerde kelime veya numara ara</label>
+            <input type="search" id="kutuphaneArama" class="arama-girdi"
+              placeholder="Kelime veya beyit numarası ara (örn. istigna, sabır, 480)" autocomplete="off">
+            <button type="button" id="aramaTemizleBtn" class="arama-temizle" aria-label="Aramayı temizle"
+              hidden>×</button>
+          </div>
+        </div>
+        <p class="arama-yardim">İpucu: Türkçe harfler (İ/ı) ve şapkalı harfler (â=a, î=i, û=u) aramada otomatik eşleşir.
+        </p>
+        <div class="filtre-serit">
+          <button type="button" class="chip-btn" id="chipTumu">Tüm Beyitler (365)</button>
+          <button type="button" class="chip-btn" id="chipFavoriler">Favorilerim (<span
+              id="favChipSayi">0</span>)</button>
+          <button type="button" class="chip-btn" id="tumTurkceAcBtn">Tüm Türkçeleri Göster</button>
+          <label for="kutuphaneDegerSelect" class="sr-only">Değere göre filtrele</label>
+          <select id="kutuphaneDegerSelect" class="deger-filtre-select">
+            <option value="">Değer filtresi: Tümü</option>
+          </select>
+        </div>
+        <p class="arama-yardim" style="margin-top:6px;">Noktalı altı çizili kelimelere dokunarak lügatçe anlamını
+          görebilirsiniz.</p>
+      </div>
+
+      <div class="raflar-grid" id="raflarGrid" aria-label="Bahis rafları"></div>
+
+      <div class="aktif-cilt-baslik" id="aktifCiltBaslik"></div>
+      <div class="arama-ozet" id="aramaOzet"></div>
+      <div class="beyit-listesi" id="beyitListesi"></div>
+    </section>
+
+    <!-- 3B. 25 SEÇKİN BEYİT VE ÖZEL OYUNLARI -->
+    <section id="bolum-secki25" class="bolum" aria-label="25 Seçkin Beyit">
+      <div class="bolum-baslik-kutusu">
+        <span class="bolum-etiket">Özel Seçki</span>
+        <h2 class="bolum-baslik">25 Seçkin Beyit</h2>
+        <p class="bolum-alt"><em>Hayriyye</em>'den derlenen 25 seçkin beyit, günümüz Türkçesi açıklamaları, kısa rehber notları ve yalnızca bu seçkiye özel 3 oyun.</p>
+      </div>
+
+      <div class="secki25-ust-sekmeler" role="tablist" aria-label="25 Seçkin Beyit görünümü">
+        <button type="button" class="oyun-sekme-btn aktif" data-secki25-sekme="liste" aria-pressed="true">25 Beyit ve Açıklamaları</button>
+        <button type="button" class="oyun-sekme-btn" data-secki25-sekme="oyun" aria-pressed="false">25 Beyit Oyunları</button>
+      </div>
+
+      <!-- Alt Sekme 1: 25 Beyit Listesi -->
+      <div id="secki25ListePanel">
+        <div class="arama-paneli">
+          <label for="secki25Arama" class="sr-only">25 seçkin beyit içinde ara</label>
+          <input type="search" id="secki25Arama" class="arama-girdi" placeholder="25 beyit içinde kelime, tema veya numara ara (örn. sabır, 14, gül)" autocomplete="off">
+          <div class="filtre-serit" id="secki25TemaSerit"></div>
+        </div>
+        <div class="arama-ozet" id="secki25Ozet"></div>
+        <div class="beyit-listesi" id="secki25Liste"></div>
+      </div>
+
+      <!-- Alt Sekme 2: 25 Beyit Oyunları -->
+      <div id="secki25OyunPanel" hidden>
+        <div class="secki25-oyun-sekmeler" role="tablist" aria-label="25 Beyit oyun seçimi">
+          <button type="button" class="oyun-sekme-btn aktif" data-secki25-oyun="misra" aria-pressed="true">Mısra Tamamla (8)</button>
+          <button type="button" class="oyun-sekme-btn" data-secki25-oyun="anlam" aria-pressed="false">Beyit–Anlam (8)</button>
+          <button type="button" class="oyun-sekme-btn" data-secki25-oyun="icerik" aria-pressed="false">İçerik & Mesaj Testi (10)</button>
+        </div>
+        <div id="secki25OyunAlani"></div>
+      </div>
+    </section>
+
+    <!-- 4. LÜGATÇE -->
+    <section id="bolum-lugatce" class="bolum" aria-label="Lügatçe">
+      <div class="bolum-baslik-kutusu">
+        <span class="bolum-etiket">Kelime Hazinesi</span>
+        <h2 class="bolum-baslik">Lügatçe</h2>
+        <p class="bolum-alt">Beyitlerde geçen seçili kelimeler için kısa anlamlar. Kütüphanedeki beyitlerde altı noktalı
+          kelimelere dokunarak da anlam balonunu açabilirsiniz.</p>
+      </div>
+      <div class="arama-paneli">
+        <label for="lugatArama" class="sr-only">Lügatçede kelime ara</label>
+        <input type="search" id="lugatArama" class="arama-girdi"
+          placeholder="Kelime veya anlam ara (örn. istiğnâ, sabr, emanet)" autocomplete="off">
+        <p class="arama-yardim" id="lugatOzet"></p>
+      </div>
+      <div class="rehber-notu">
+        <span class="rehber-notu-etiket">Rehber notu</span>
+        Bu listede yalnızca anlamından emin olunan kelimelere yer verilmiştir; tam kaynakça/onay için
+        <code>data/lugat.js</code> incelenebilir.
+      </div>
+      <div class="lugat-grid" id="lugatListesi"></div>
+    </section>
+
+    <!-- 5. DEĞER HARİTASI -->
+    <section id="bolum-degerler" class="bolum" aria-label="Değer Haritası">
+      <div class="bolum-baslik-kutusu">
+        <span class="bolum-etiket">Tematik Keşif</span>
+        <h2 class="bolum-baslik">Değer Haritası</h2>
+        <p class="bolum-alt">365 beytin tamamı 16 değer başlığı altında etiketlenmiştir. Bir değere dokunarak o değerle
+          ilişkili beyitleri listeleyin.</p>
+      </div>
+      <div class="rehber-notu">
+        <span class="rehber-notu-etiket">Rehber notu</span>
+        Aşağıdaki değer etiketleri eğitim rehberliği amacıyla oluşturulmuştur ve öğretmen/araştırmacı onayına açıktır
+        (<code>data/etiketler.js</code>).
+      </div>
+      <div class="deger-grid" id="degerHaritasiGrid"></div>
+      <div class="aktif-cilt-baslik" id="degerHaritasiBaslik"></div>
+      <div class="beyit-listesi" id="degerHaritasiBeyitler"></div>
+    </section>
+
+    <!-- 6. SOHBET ROBOTU: YOL ARKADAŞI -->
+    <section id="bolum-sohbet" class="bolum" aria-label="Yol Arkadaşı Sohbet Robotu">
+      <div class="bolum-baslik-kutusu">
+        <span class="bolum-etiket">Kural Tabanlı Rehber</span>
+        <h2 class="bolum-baslik">Yol Arkadaşı</h2>
+        <p class="bolum-alt">Dış yapay zekâ servisi olmadan, yalnızca <em>Hayriyye</em>'deki 365 beyit ve yerel
+          kurallarla yanıt verir.</p>
+      </div>
+
+      <div class="sohbet-kutu">
+        <div class="sohbet-ust">
+          <div class="sohbet-kimlik">
+            <div class="sohbet-avatar" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z" />
+              </svg>
+            </div>
+            <div>
+              <h3>Yol Arkadaşı</h3>
+              <small>Yerel · Hayriyye rehberi (Nâbî değildir)</small>
+            </div>
+          </div>
+          <button type="button" class="sohbet-temizle-btn" id="sohbetTemizleBtn" aria-label="Sohbeti temizle">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="3 6 5 6 21 6"></polyline>
+              <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+              <path d="M10 11v6M14 11v6M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path>
+            </svg>
+            <span>Sohbeti Temizle</span>
+          </button>
+        </div>
+
+        <div class="sohbet-gizlilik-bandi">
+          Yazdıklarınız hiçbir yere gönderilmez ve kaydedilmez; sayfayı kapattığınızda silinir.
+        </div>
+
+        <div class="sohbet-mesajlar" id="sohbetMesajlar" role="log" aria-live="polite"></div>
+
+        <div class="hazir-soru-serit" id="hazirSoruSerit" aria-label="Hazır sorular"></div>
+
+        <form class="sohbet-form" id="sohbetForm">
+          <label for="sohbetGirdi" class="sr-only">Mesajınızı yazın</label>
+          <input type="text" id="sohbetGirdi" class="sohbet-girdi"
+            placeholder="Bir konu, kavram veya beyit no yazın (örn. 480. beyti açıkla)" autocomplete="off">
+          <button type="submit" class="btn btn-lacivert">Gönder</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 7. KARAR KAVŞAĞI -->
+    <section id="bolum-ikilem" class="bolum" aria-label="Karar Kavşağı">
+      <div class="bolum-baslik-kutusu">
+        <span class="bolum-etiket">İkilem Oyunu</span>
+        <h2 class="bolum-baslik">Karar Kavşağı</h2>
+        <p class="bolum-alt">Lise hayatından 12 günlük durum. Her seçimin olası sonuçlarını, ilgili <em>Hayriyye</em>
+          beytini ve düşünme sorusunu keşfedin.</p>
+      </div>
+      <div class="ikilem-ust-panel">
+        <div class="ikilem-ilerleme-satir">
+          <span id="ikilemIlerleme">0 / 12 senaryo incelendi</span>
+          <button type="button" class="btn btn-cerceveli btn-kucuk" id="ikilemSifirlaBtn">İlerlemeyi Sıfırla</button>
+        </div>
+        <div class="ilerleme-cubugu" aria-hidden="true">
+          <div class="ilerleme-dolgu" id="ikilemIlerlemeBar"></div>
+        </div>
+        <div class="ikilem-secici" id="ikilemSecici" aria-label="Senaryo seçici"></div>
+      </div>
+      <div id="ikilemSahne"></div>
+    </section>
+
+    <!-- 8. OYUNLAR -->
+    <section id="bolum-oyunlar" class="bolum" aria-label="Oyunlar">
+      <div class="bolum-baslik-kutusu">
+        <span class="bolum-etiket">Etkileşimli Pekiştirme</span>
+        <h2 class="bolum-baslik">Oyunlar ve Yarışmalar</h2>
+        <p class="bolum-alt">Önce ısınma sorusuyla başlayın; ardından mısra eşleştirme, beyit–anlam, değer eşleştirme, kelime avı ve 15 soruluk bilgi yarışmasıyla rozetler kazanın.</p>
+      </div>
+
+      <!-- İlk Karşılama Sorusu: Hayriyye kimin eseri ve hangi amaçla yazıldı? -->
+      <div id="oyunGirisSorusu" class="oyun-giris-sorusu"></div>
+
+      <div class="oyun-sekmeler" role="tablist" aria-label="Oyun seçimi">
+        <button type="button" class="oyun-sekme-btn aktif" data-oyun-sec="misra" aria-pressed="true">Mısra Eşleştirme</button>
+        <button type="button" class="oyun-sekme-btn" data-oyun-sec="anlam" aria-pressed="false">Beyit–Anlam</button>
+        <button type="button" class="oyun-sekme-btn" data-oyun-sec="deger" aria-pressed="false">Hangi Değer?</button>
+        <button type="button" class="oyun-sekme-btn" data-oyun-sec="kelime" aria-pressed="false">Kelime Avı</button>
+        <button type="button" class="oyun-sekme-btn" data-oyun-sec="quiz" aria-pressed="false">Bilgi Yarışması (15)</button>
+      </div>
+      <div id="oyunAlani"></div>
+
+      <h3 class="alt-bolum-baslik" style="margin-top:26px;">Rozet Vitrini</h3>
+      <p style="margin:0;font-size:0.86rem;color:var(--metin-soluk);">Kazandığınız rozetler yalnızca bu cihazda
+        (<code>localStorage</code>) saklanır.</p>
+      <div class="rozet-vitrini" id="rozetVitrini"></div>
+    </section>
+
+    <!-- 9. GÜNÜN ÖĞÜDÜ -->
+    <section id="bolum-gunun-ogudu" class="bolum" aria-label="Günün Öğüdü">
+      <div class="bolum-baslik-kutusu">
+        <span class="bolum-etiket">Günlük Seçki</span>
+        <h2 class="bolum-baslik">Günün Öğüdü</h2>
+        <p class="bolum-alt" id="gununOguduTarih">Bugünün tarihi için seçilen beyit</p>
+      </div>
+      <div class="gunun-ogudu-sarma">
+        <div id="gununOguduKart"></div>
+        <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px;">
+          <button type="button" class="btn btn-cerceveli" id="bugununOguduBtn">Bugünün Beytine Dön</button>
+          <button type="button" class="btn btn-lacivert" id="rastgeleOgutBtn">Başka Bir Beyit Getir</button>
+        </div>
+        <div class="rehber-notu" style="margin-top:16px;">
+          <span class="rehber-notu-etiket">Rehber notu</span>
+          Günün Öğüdü, cihazınızın tarihine göre 365 beyit içinden her gün farklı bir beyit gösterecek şekilde otomatik
+          seçilir.
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. HAKKINDA VE KAYNAKÇA -->
+    <section id="bolum-hakkinda" class="bolum" aria-label="Hakkında ve Kaynakça">
+      <div class="bolum-baslik-kutusu">
+        <span class="bolum-etiket">Rehber Bilgisi</span>
+        <h2 class="bolum-baslik">Hakkında ve Kaynakça</h2>
+        <p class="bolum-alt">Rehberin amacı, içeriğinin özeti, gizlilik ilkesi ve yararlanılan kaynaklar.</p>
+      </div>
+
+      <div class="bilgi-grid">
+        <article class="yazma-kart bilgi-kart">
+          <h3>Amaç</h3>
+          <p><strong>Öğütlerle Yol Arkadaşım</strong>, öğrencilerin ahlaki değerlerin farkında olmalarını desteklemek;
+            Divan edebiyatının değerli eseri <em>Hayriyye</em>'yi ve şairi <strong>Nâbî</strong>'yi özgün metne sadık,
+            anlaşılır ve etkileşimli bir yaklaşımla daha yakından tanımalarını sağlamak amacıyla hazırlanmıştır.</p>
+          <p style="margin-top:8px;">Bu uygulamada hiçbir kurum, okul veya ticari marka adı ve logosu yer almaz.</p>
+        </article>
+
+        <article class="yazma-kart bilgi-kart">
+          <h3>Gizlilik ve Yerel Çalışma</h3>
+          <p>Üyelik, ad-soyad, e-posta, çerez, analitik veya dış yapay zekâ servisi yoktur. Favori beyitleriniz,
+            görünüm ayarlarınız ve oyun/ikilem ilerlemeniz yalnızca bu cihazdaki tarayıcı hafızasında
+            (<code>localStorage</code>) saklanır; sohbet yazışmaları hiçbir yere kaydedilmez.</p>
+        </article>
+      </div>
+
+      <article class="yazma-kart" style="margin-bottom:14px;">
+        <h3 style="margin-top:0;font-family:var(--font-baslik);color:var(--lacivert);">Uygulamada Neler Var?</h3>
+        <ul class="kaynakca-liste">
+          <li><strong>Dijital Kütüphane:</strong> 13 bahis (cilt) hâlinde toplam 365 özgün beyit, açılıp kapanabilen
+            günümüz Türkçesi karşılıkları, favorileme, kopyalama/paylaşma ve Türkçe/şapkalı harf uyumlu arama.</li>
+          <li><strong>Nâbî'nin Dünyası:</strong> Nâbî'nin hayatı, edebî kişiliği, 17. yüzyıl ortamı, hikemî şiir
+            anlayışı, eserleri ve zaman çizelgesi.</li>
+          <li><strong>Günün Öğüdü:</strong> Tarihe göre her gün değişen bir <em>Hayriyye</em> beyti.</li>
+          <li><strong>Lügatçe:</strong> 55 seçili kelimenin sade açıklaması ve beyit içinde dokununca açılan anlam
+            balonları.</li>
+          <li><strong>Değer Haritası:</strong> 365 beytin 16 temel ahlaki ve insani değer başlığı altında tematik
+            keşfi.</li>
+          <li><strong>Yol Arkadaşı:</strong> Dış yapay zekâ olmadan, yalnızca <em>Hayriyye</em> beyitleri ve yerel
+            kurallarla yanıt veren sohbet rehberi.</li>
+          <li><strong>Karar Kavşağı:</strong> Günlük lise hayatından 12 ikilem senaryosu, olası sonuçlar, ilgili
+            beyitler ve düşünme soruları.</li>
+          <li><strong>Oyunlar ve Rozetler:</strong> Isınma sorusu, mısra eşleştirme, beyit–anlam eşleştirme, değer
+            eşleştirme, kelime avı, 15 soruluk bilgi yarışması ve kazanılabilir rozetler.</li>
+        </ul>
+      </article>
+
+      <article class="yazma-kart" style="margin-bottom:14px;">
+        <h3 style="margin-top:0;font-family:var(--font-baslik);color:var(--lacivert);">Kaynakça</h3>
+        <ul class="kaynakca-liste">
+          <li>Karahan, Abdülkadir (2006). “Nâbî”. <em>TDV İslâm Ansiklopedisi</em>, Cilt: 32, ss. 258–260.</li>
+          <li>Mengi, Mine. <em>Eski Türk Edebiyatı Tarihi</em>, Akçağ Yayınları, Ankara, 3. Baskı.</li>
+          <li>Mengi, Mine. <em>Divan Şiiri Yazıları</em>, Akçağ Yayınları, Ankara, 2. Baskı.</li>
+          <li>Mengi, Mine (1987). <em>Divan Şiirinde Hikemî Tarzın Büyük Temsilcisi Nâbî</em>, Atatürk Kültür Merkezi
+            Yayınları, Ankara.</li>
+          <li>Pala, İskender (2004). <em>Yusuf Nâbî – Hayriyye</em>, Kapı Yayınları, İstanbul.</li>
+          <li><strong>Veri Dosyası (<code>data/beyitler.js</code>):</strong> <em>Hayriyye</em>, Nâbî. 13 bahiste toplam
+            365 beyit bulunur. Günümüz Türkçesine aktarım bu rehber için yeniden yazılmıştır; özgün beyit mısraları ve
+            günümüz Türkçesi karşılıkları değiştirilmeden gösterilir.</li>
+        </ul>
+      </article>
+
+      <div class="rehber-notu">
+        <span class="rehber-notu-etiket">Rehber notu</span>
+        Uygulamadaki açıklama kartları, düşünme soruları, senaryolar ve oyun soruları özgün <em>Hayriyye</em> metninden
+        açıkça ayrılır.
+      </div>
+    </section>
+
+    <footer class="sayfa-alt">
+      Öğütlerle Yol Arkadaşım · Nâbî'nin <em>Hayriyye</em> eseri üzerine yerel dijital rehber
+    </footer>
+  </main>
+
+  <!-- ============================= MOBİL ALT MENÜ ============================= -->
+  <nav class="alt-menu" aria-label="Alt menü">
+    <button type="button" class="alt-btn aktif" data-git="giris">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" />
+      </svg>
+      <span>Giriş</span>
+    </button>
+    <button type="button" class="alt-btn" data-git="kutuphane">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+      </svg>
+      <span>Kütüphane</span>
+    </button>
+    <button type="button" class="alt-btn" data-git="sohbet">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+      </svg>
+      <span>Rehber</span>
+    </button>
+    <button type="button" class="alt-btn" data-git="gunun-ogudu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2" />
+      </svg>
+      <span>Bugün</span>
+    </button>
+    <button type="button" class="alt-btn" id="altDahaBtn" aria-haspopup="dialog" aria-controls="dahaPanelOrtu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="5" cy="12" r="1.5" />
+        <circle cx="12" cy="12" r="1.5" />
+        <circle cx="19" cy="12" r="1.5" />
+      </svg>
+      <span>Diğer</span>
+    </button>
+  </nav>
+
+  <!-- Mobil "Diğer Bölümler" Çekmecesi -->
+  <div class="daha-panel-ortu" id="dahaPanelOrtu" role="dialog" aria-modal="true" aria-labelledby="dahaBaslik" hidden>
+    <div class="daha-panel">
+      <div class="daha-panel-baslik">
+        <h2 id="dahaBaslik">Tüm Bölümler</h2>
+        <button type="button" class="btn btn-cerceveli btn-kucuk" id="dahaKapatBtn">Kapat</button>
+      </div>
+      <div class="daha-grid">
+        <button type="button" class="daha-ogesi" data-git="secki25">
+          25 Seçkin Beyit
+          <small>Özel seçki & oyunlar</small>
+        </button>
+        <button type="button" class="daha-ogesi" data-git="nabi">
+          Nâbî'nin Dünyası
+          <small>Hayatı ve dönem</small>
+        </button>
+        <button type="button" class="daha-ogesi" data-git="lugatce">
+          Lügatçe
+          <small>Sözlük & anlamlar</small>
+        </button>
+        <button type="button" class="daha-ogesi" data-git="degerler">
+          Değer Haritası
+          <small>16 değer başlığı</small>
+        </button>
+        <button type="button" class="daha-ogesi" data-git="ikilem">
+          Karar Kavşağı
+          <small>12 ikilem senaryosu</small>
+        </button>
+        <button type="button" class="daha-ogesi" data-git="oyunlar">
+          Oyunlar
+          <small>4 oyun & rozetler</small>
+        </button>
+        <button type="button" class="daha-ogesi" data-git="hakkinda">
+          Hakkında & Kaynakça
+          <small>Metin ve gizlilik</small>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Lügatçe Anlam Balonu -->
+  <div class="lugat-balon-ortu" id="lugatBalonOrtu" role="dialog" aria-modal="true" aria-labelledby="lugatBalonKelime"
+    hidden>
+    <div class="lugat-balon">
+      <div class="lugat-balon-ust">
+        <h3 class="lugat-balon-kelime" id="lugatBalonKelime"></h3>
+        <button type="button" class="btn btn-cerceveli btn-kucuk" id="lugatBalonKapat">Kapat</button>
+      </div>
+      <p class="lugat-balon-anlam" id="lugatBalonAnlam"></p>
+      <p style="margin:0;font-size:0.76rem;color:var(--metin-soluk);">Lügatçe notu · Özgün beyit metni
+        değiştirilmemiştir.</p>
+    </div>
+  </div>
+
+  <!-- Avatar & İsim Oluşturma Modalı -->
+  <div class="lugat-balon-ortu" id="profilModalOrtu" role="dialog" aria-modal="true" aria-labelledby="profilModalBaslik" hidden>
+    <div class="profil-modal">
+      <div class="lugat-balon-ust">
+        <h3 class="lugat-balon-kelime" id="profilModalBaslik">Yolcu Kimliğini Oluştur</h3>
+        <button type="button" class="btn btn-cerceveli btn-kucuk" id="profilModalKapat" aria-label="Kapat">Kapat</button>
+      </div>
+      <p class="profil-modal-aciklama">Kütüphanede sana nasıl hitap edelim? Bir simge (avatar) seçip adını yazabilir ya da isimsiz devam edebilirsin.</p>
+
+      <form id="profilForm">
+        <label class="profil-etiket" for="profilAdGirdi">Adın veya takma adın <small>(isteğe bağlı)</small></label>
+        <input type="text" id="profilAdGirdi" class="arama-girdi" maxlength="24" placeholder="Örn. Zeynep, Emir..." autocomplete="off">
+
+        <p class="profil-etiket" style="margin-top:12px;">Avatarını Seç</p>
+        <div class="avatar-grid" id="avatarGrid" role="radiogroup" aria-label="Avatar seçimi"></div>
+
+        <p class="profil-gizlilik-not">Adın ve avatarın hiçbir yere gönderilmez; yalnızca bu cihazdaki tarayıcı hafızasında tutulur.</p>
+
+        <div class="profil-aksiyonlar">
+          <button type="submit" class="btn btn-lacivert">Yolculuğa Başla</button>
+          <button type="button" class="btn btn-cerceveli" id="profilAtlaBtn">İsimsiz Devam Et</button>
+          <button type="button" class="btn btn-cerceveli btn-kucuk" id="profilSifirlaBtn" hidden>Profili Sil</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Bildirim -->
+  <div class="bildirim-toast" id="bildirimToast" role="status" aria-live="polite"></div>
+
+  <!-- Veriler <script> etiketiyle yüklenir (fetch yok; file:// uyumlu) -->
+  <script src="data/beyitler.js"></script>
+  <script src="data/nabi.js"></script>
+  <script src="data/etiketler.js"></script>
+  <script src="data/lugat.js"></script>
+  <script src="data/sohbet.js"></script>
+  <script src="data/ikilemler.js"></script>
+  <script src="data/oyunlar.js"></script>
+  <script src="data/secki25.js"></script>
+  <script src="js/yardimci.js"></script>
+  <script src="js/kutuphane.js"></script>
+  <script src="js/sohbet.js"></script>
+  <script src="js/ikilemler.js"></script>
+  <script src="js/oyunlar.js"></script>
+  <script src="js/secki25.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>
