@@ -27,12 +27,4 @@ Herhangi bir statik barındırma hizmetine (ör. GitHub Pages, Netlify, Cloudfla
 - `data/oyunlar.js` — 10 soruluk bilgi yarışması, kelime avı havuzu ve 6 rozet
 - `js/yardimci.js`, `js/kutuphane.js`, `js/sohbet.js`, `js/ikilemler.js`, `js/oyunlar.js`, `js/app.js` — Uygulama mantığı
 
-## İnsan / Öğretmen Onayı Bekleyen İçerikler
-Özgün `data/beyitler.js` dosyasına **hiçbir müdahale yapılmamıştır**. Eğitim materyali olarak dağıtılmadan önce aşağıdaki rehber içeriklerinin alan öğretmeni veya proje danışmanınca gözden geçirilmesi önerilir:
-1. **`data/beyitler.js` günümüz Türkçesi aktarımı:** Yeni yüklenen dosya proje için yeniden yazıldığını belirttiğinden son redaksiyon kontrolü.
-2. **`data/etiketler.js`:** 365 beyte atanan 16 değer etiketinin pedagojik uygunluğu.
-3. **`data/lugat.js`:** 55 kelimenin kısa tanımlarının lise düzeyine uygunluğu.
-4. **`data/ikilemler.js`:** 12 lise hayatı senaryosunun ve düşünme sorularının rehberlik açısından uygunluğu.
-5. **`data/sohbet.js`:** Güvenlik yönlendirmesi (güvenilir yetişkin, okul rehberlik servisi, **112**) ve konu eşleştirme sözlüğü.
-6. **`data/oyunlar.js`:** 10 bilgi yarışması sorusu ve kelime avı tanımları.
-7. **Kaynakça basım yılı/sayfa bilgileri:** `index.html` içindeki *Eski Türk Edebiyatı Tarihi* ve *Divan Şiiri Yazıları* baskı yıllarının tamamlanması.
+
